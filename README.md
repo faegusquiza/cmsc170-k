@@ -2,7 +2,7 @@
 
 **CMSC 170 Project**
 
-**Researchers:** Marc Daniel Deang, Fatima Eryn Egusquiza, Fatima Eryn Egusquiza, John Bryan Escobia, and Jude Gabriel Padilla
+**Researchers:** Marc Daniel Deang, Fatima Eryn Egusquiza, John Bryan Escobia, and Jude Gabriel Padilla
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/faegusquiza/cmsc170-k)
 [![Dataset](https://img.shields.io/badge/Data-NASA%20POWER-blue)](https://power.larc.nasa.gov/data-access-viewer/#single-point)
